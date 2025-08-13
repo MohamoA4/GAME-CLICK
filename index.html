@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Clicker Infini</title>
+    <meta name="description" content="Un mini-jeu avec un bouton sur lequel on peut cliquer à l'infini." />
+    <link rel="preconnect" href="." />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <header class="head">
+        <h1>Clicker Infini</h1>
+        <p class="subtitle">Clique autant que tu veux 🔥</p>
+      </header>
+
+      <section class="panel" aria-live="polite">
+        <div class="score" id="score" aria-label="Nombre de clics">0</div>
+        <button id="clickBtn" class="cta" aria-describedby="score">CLIQUE</button>
+        <div class="row">
+          <button id="resetBtn" class="ghost" title="Remettre le score à zéro">Réinitialiser</button>
+          <label class="switch" title="Sauvegarder automatiquement le score">
+            <input type="checkbox" id="saveToggle" checked aria-label="Sauvegarde auto" />
+            <span>💾 Auto‑save</span>
+          </label>
+        </div>
+        <p class="hint">Astuce : appuie aussi sur la barre d’espace ou Entrée.</p>
+      </section>
+
+      <footer class="foot">
+        <small>Fait avec ❤️ – 100% local, aucune donnée envoyée.</small>
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
